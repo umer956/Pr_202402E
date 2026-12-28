@@ -1,0 +1,25 @@
+body{
+    margin: 0px;
+    padding: 0px;
+}
+.navebar{
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(228, 150, 33);
+    padding: 10px;
+}
+.navebar .list ul{
+    display: flex;
+    gap: 20px;
+ list-style: none;
+}
+.navebar .list ul li a{
+text-decoration: none;
+color: rgb(135, 56, 6);
+font-size: 20px;
+}
+.navebar .list ul li a:hover{
+text-decoration: underline;
+color: rgb(255, 255, 255);
+font-size: 20px;
+}
